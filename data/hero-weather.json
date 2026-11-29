@@ -1,8 +1,8 @@
 {
- "time": "2026-11-29T09:15",
+ "time": "2026-11-29T19:45",
  "interval": 900,
- "temperature_2m": 20.6,
+ "temperature_2m": 17.7,
  "weather_code": 2,
- "is_day": 1,
- "wind_speed_10m": 13.1
+ "is_day": 0,
+ "wind_speed_10m": 1.3
 }
