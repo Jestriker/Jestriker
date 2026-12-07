@@ -1,8 +1,8 @@
 {
- "time": "2026-12-07T10:15",
+ "time": "2026-12-08T00:45",
  "interval": 900,
- "temperature_2m": 16.4,
- "weather_code": 3,
- "is_day": 1,
- "wind_speed_10m": 18.5
+ "temperature_2m": 12.5,
+ "weather_code": 80,
+ "is_day": 0,
+ "wind_speed_10m": 13.6
 }
