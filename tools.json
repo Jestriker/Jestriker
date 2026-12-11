@@ -7,7 +7,7 @@
     "role": "Cyber Security · Networking · Tool Builder",
     "since": "2019-11-01"
   },
-  "featured": ["Vexy", "JustCode"],
+  "featured": ["Lumelyy", "Vexy", "JustCode", "TeGriAi"],
   "layout": ["about", "now", "projects", "liamos", "activity", "stats", "shiplog", "security", "stack", "contact", "guestbook"],
   "stack": ["js", "ts", "py", "java", "c", "cs", "bash", "powershell", "html", "css", "mysql", "react", "nextjs", "tailwind", "nodejs", "express", "electron", "tauri", "discordjs", "gradle", "maven", "idea", "linux", "kali", "ubuntu", "debian", "nginx", "docker", "wireshark", "arduino", "cloudflare", "workers", "vercel", "supabase", "firebase", "mongodb", "redis", "git", "github", "githubactions", "vscode", "visualstudio", "figma", "blender", "ps", "pr", "ae", "npm", "pnpm", "notion"],
   "tools": [
