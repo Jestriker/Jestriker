@@ -1,11 +1,41 @@
 // SHIP LOG — `tail -f` of the latest releases, pushes and sites going live, on a CRT terminal.
 export const id = 'shiplog';
 
+const notes = 'https://vexybot.com/changelog';
+const initial = [
+  ['3.3.0', '2026-12-11'],
+  ['3.2.0', '2026-12-11'],
+  ['3.1.0', '2026-12-11'],
+];
+
+export async function data({ cache }) {
+  const previous = cache.get('vexy-releases') ?? initial;
+  try {
+    const res = await fetch(notes, { signal: AbortSignal.timeout(8000) });
+    if (!res.ok) throw new Error(String(res.status));
+    const entries = new Map(previous);
+    for (const item of (await res.text()).split(/<li\b/i)) {
+      const version = item.match(/^\s[^>]*\bid="v(\d+\.\d+\.\d+)"/i)?.[1];
+      const day = item.match(/<time\b[^>]*datetime="(\d{4}-\d{2}-\d{2})"/i)?.[1];
+      if (version && day && Number.isFinite(Date.parse(day))) entries.set(version, day);
+    }
+    const recent = [...entries].sort(([a], [b]) => b.localeCompare(a, 'en', { numeric: true })).slice(0, 3);
+    cache.set('vexy-releases', recent);
+    return recent;
+  } catch (error) {
+    console.warn('Using cached Vexy releases', error.message);
+    return previous;
+  }
+}
+
 function log(ctx) {
   const { C, MONO, now } = ctx;
   const { svg, typed, crtDefs, crtOverlay, esc, ago } = ctx.lib;
   const light = C.name === 'light';
-  const ev = ctx.data.github?.events ?? [];
+  const releases = (ctx.data.shiplog ?? initial).map(([version, when]) =>
+    ({ when, kind: 'release', label: 'Vexy v' + version }));
+  const ev = [...releases, ...(ctx.data.github?.events ?? []).filter(e => !e.label.startsWith('Vexy →'))]
+    .sort((a, b) => (b.when ?? '').slice(0, 10).localeCompare((a.when ?? '').slice(0, 10)));
   const W = 1200, H = 110 + ev.length * 28, id = 's';
   const icon = { release: ['▲', C.green], push: ['◆', C.blue], online: ['●', C.warn] };
   const start = 1.3;
@@ -51,5 +81,7 @@ export function render(ctx) {
 export function readme(ctx) {
   return `${ctx.pic('h-shiplog.svg', `width="100%" alt="${ctx.no('shiplog')} // Ship log"`)}
 
-${ctx.pic('shiplog.svg', 'width="100%" alt="Ship log — latest releases and pushes"')}`;
+${ctx.pic('shiplog.svg', 'width="100%" alt="Ship log — latest releases and pushes"')}
+
+Vexy patch notes · ${(ctx.data.shiplog ?? initial).map(([v]) => `[v${v}](${notes}#v${v})`).join(" · ")}`;
 }

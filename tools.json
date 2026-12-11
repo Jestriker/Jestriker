@@ -83,6 +83,13 @@
       }
     },
     {
+      "name": "TourIts",
+      "tagline": "Plan a trip day by day, map your stops and check exchange rates before changing money.",
+      "url": "https://tourits.app",
+      "tags": ["travel", "mobile", "maps"],
+      "accent": "#28c4bd"
+    },
+    {
       "name": "SkyMe",
       "tagline": "A Fabric mod for Hypixel SkyBlock with a shared HUD editor, dungeon maps and highlight-only solvers.",
       "url": "https://skyme.dev",
