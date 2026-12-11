@@ -2,7 +2,7 @@
      Edit tools.json or scripts/sections/*, not the blocks below. -->
 
 <!-- section:hero:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=7bec7844"/><img src="assets/hero.svg?v=72c0b788" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=1d63c443"/><img src="assets/hero.svg?v=6238c7df" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
 <!-- section:hero:end -->
 
 <!-- section:badges:start -->
@@ -36,24 +36,25 @@
 <!-- section:projects:start -->
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-projects-light.svg?v=60053755"/><img src="assets/h-projects.svg?v=b3e6d0b2" width="100%" alt="03 // MORE PROJECTS"/></picture></p>
 <p align="center">
-  <a href="https://skyme.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/skyme-light.svg?v=8b66c4fd"/><img src="assets/tools/skyme.svg?v=8a91749e" width="49%" alt="SkyMe — A Fabric mod for Hypixel SkyBlock with a shared HUD editor, dungeon maps and highlight-only solvers."/></picture></a>
-  <a href="https://justplugin.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/justplugin-light.svg?v=18250053"/><img src="assets/tools/justplugin.svg?v=022b18d3" width="49%" alt="JustPlugin — Manage a Minecraft server with 200+ commands for moderation, economy and teleportation. Native Folia support."/></picture></a>
+  <a href="https://tourits.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/tourits-light.svg?v=5feb5b29"/><img src="assets/tools/tourits.svg?v=16c5a40b" width="49%" alt="TourIts — Plan a trip day by day, map your stops and check exchange rates before changing money."/></picture></a>
+  <a href="https://skyme.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/skyme-light.svg?v=bb77aa9d"/><img src="assets/tools/skyme.svg?v=b4edda86" width="49%" alt="SkyMe — A Fabric mod for Hypixel SkyBlock with a shared HUD editor, dungeon maps and highlight-only solvers."/></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Jestriker/justmic-releases/releases/latest"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/justmic-light.svg?v=f907eda6"/><img src="assets/tools/justmic.svg?v=08dbf807" width="49%" alt="JustMic — Virtual microphone with a studio chain, soundboard and voice changer."/></picture></a>
-  <a href="https://github.com/Jestriker/parpar-executor-releases/releases/latest"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/parpar-executor-light.svg?v=826b8bbf"/><img src="assets/tools/parpar-executor.svg?v=919e82f4" width="49%" alt="Parpar Executor — Set up and manage game servers, including FiveM, from a desktop app."/></picture></a>
+  <a href="https://justplugin.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/justplugin-light.svg?v=ff5a432d"/><img src="assets/tools/justplugin.svg?v=a3e2fdb9" width="49%" alt="JustPlugin — Manage a Minecraft server with 200+ commands for moderation, economy and teleportation. Native Folia support."/></picture></a>
+  <a href="https://github.com/Jestriker/justmic-releases/releases/latest"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/justmic-light.svg?v=3b9716fe"/><img src="assets/tools/justmic.svg?v=5099344f" width="49%" alt="JustMic — Virtual microphone with a studio chain, soundboard and voice changer."/></picture></a>
 </p>
 <p align="center">
-  <a href="https://tools.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/liam-s-tools-light.svg?v=6ca3857a"/><img src="assets/tools/liam-s-tools.svg?v=67de266d" width="49%" alt="Liam&#39;s Tools — One place for all the little utilities: security checks, digital footprint, password tools, converters and secure note sharing."/></picture></a>
-  <a href="https://zombies.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/liam-vs-zombies-light.svg?v=0130a754"/><img src="assets/tools/liam-vs-zombies.svg?v=9415e386" width="49%" alt="Liam vs. Zombies — Survive the horde in your browser. Move with WASD or the arrow keys and attack with Space."/></picture></a>
+  <a href="https://github.com/Jestriker/parpar-executor-releases/releases/latest"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/parpar-executor-light.svg?v=3bddc5cd"/><img src="assets/tools/parpar-executor.svg?v=f253687e" width="49%" alt="Parpar Executor — Set up and manage game servers, including FiveM, from a desktop app."/></picture></a>
+  <a href="https://tools.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/liam-s-tools-light.svg?v=3598212f"/><img src="assets/tools/liam-s-tools.svg?v=163cdb37" width="49%" alt="Liam&#39;s Tools — One place for all the little utilities: security checks, digital footprint, password tools, converters and secure note sharing."/></picture></a>
 </p>
 <p align="center">
-  <a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/paint-light.svg?v=2a694b57"/><img src="assets/tools/paint.svg?v=7c2128ae" width="49%" alt="Paint — A paint app that runs right inside LiamOS — open it from the dock at liam.plus."/></picture></a>
+  <a href="https://zombies.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/liam-vs-zombies-light.svg?v=a78f62f8"/><img src="assets/tools/liam-vs-zombies.svg?v=9dff66dc" width="49%" alt="Liam vs. Zombies — Survive the horde in your browser. Move with WASD or the arrow keys and attack with Space."/></picture></a>
+  <a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/paint-light.svg?v=4a4e3371"/><img src="assets/tools/paint.svg?v=04cf57f7" width="49%" alt="Paint — A paint app that runs right inside LiamOS — open it from the dock at liam.plus."/></picture></a>
 </p>
 <!-- section:projects:end -->
 
 <!-- section:snake:start -->
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg?v=83903e66"/><img src="assets/snake.svg?v=d8593f99" width="100%" alt="A pixel snake spelling project names crawls across the page"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg?v=abeed854"/><img src="assets/snake.svg?v=63f79073" width="100%" alt="A pixel snake spelling project names crawls across the page"/></picture></p>
 <!-- section:snake:end -->
 
 <!-- section:liamos:start -->
@@ -66,7 +67,7 @@
 <!-- section:activity:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-activity-light.svg?v=1ccfe267"/><img src="assets/h-activity.svg?v=f9d83384" width="100%" alt="Activity"/></picture>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=b93163f8"/><img src="assets/activity.svg?v=23096005" width="100%" alt="3656 commits in the last 6 months across 110 active days, rendered as a 3D pixel-art city"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=00a0aec1"/><img src="assets/activity.svg?v=0db3245c" width="100%" alt="3657 commits in the last 6 months across 110 active days, rendered as a 3D pixel-art city"/></picture></p>
 <!-- section:activity:end -->
 
 <br/>
@@ -74,7 +75,7 @@
 <!-- section:stats:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-stats-light.svg?v=1fb7e944"/><img src="assets/h-stats.svg?v=145a13d3" width="100%" alt="06 // By the numbers"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=39ba31a2"/><img src="assets/stats.svg?v=e7911a2c" width="100%" alt="11 projects · 151 releases · 853 downloads · 7 years on GitHub"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=8384be5c"/><img src="assets/stats.svg?v=6c1e7ec3" width="100%" alt="12 projects · 151 releases · 853 downloads · 7 years on GitHub"/></picture>
 
 <sub>Release and download totals cover GitHub release assets for JustCode, SkyMe, JustMic, Parpar Executor. Downloads count files, including updates.</sub>
 <!-- section:stats:end -->
@@ -84,7 +85,9 @@
 <!-- section:shiplog:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-shiplog-light.svg?v=d421fcbc"/><img src="assets/h-shiplog.svg?v=0e7d71f6" width="100%" alt="07 // Ship log"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/shiplog-light.svg?v=a3f3f3c3"/><img src="assets/shiplog.svg?v=8e2f1b24" width="100%" alt="Ship log — latest releases and pushes"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/shiplog-light.svg?v=14c5c886"/><img src="assets/shiplog.svg?v=f9e9d6e8" width="100%" alt="Ship log — latest releases and pushes"/></picture>
+
+Vexy patch notes · [v3.3.0](https://vexybot.com/changelog#v3.3.0) · [v3.2.0](https://vexybot.com/changelog#v3.2.0) · [v3.1.0](https://vexybot.com/changelog#v3.1.0)
 <!-- section:shiplog:end -->
 
 <br/>
@@ -120,5 +123,5 @@
 <!-- section:visitors:end -->
 
 <!-- section:footer:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=ab2bebbe"/><img src="assets/footer.svg?v=14f3f00e" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=891780e6"/><img src="assets/footer.svg?v=c8cee4c5" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
 <!-- section:footer:end -->
