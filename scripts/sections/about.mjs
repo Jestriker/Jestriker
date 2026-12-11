@@ -18,8 +18,8 @@ export function render(ctx) {
     ['gap'],
     ['cmd', 'cat ~/.about'],
     ['out', '> builds tools, ships them, then tries to break them.'],
-    ['out', '> networks · security · game servers · pixels.'],
-    ['out', `> online since ${since} · based in israel · home: liam.plus`],
+    ['out', '> security · coding tools · game servers · pixels.'],
+    ['out', `> online since ${since} · home: liam.plus`],
     ['gap'],
     ['prompt'],
   ];
@@ -84,5 +84,5 @@ export function render(ctx) {
 
 export function readme(ctx) {
   return `<p align="center">${ctx.pic('h-about.svg', 'width="100%" alt="HELLOWORLD"')}</p>
-<p align="center">${ctx.pic('about.svg', 'width="100%" alt="whoami: Liam Abu. Builds tools, ships them, then tries to break them. Networks, security, game servers, pixels. Based in Israel, home at liam.plus."')}</p>`;
+<p align="center">${ctx.pic('about.svg', 'width="100%" alt="whoami: Liam Abu. Builds tools, ships them, then tries to break them. Security, coding tools, game servers, pixels. Home at liam.plus."')}</p>`;
 }

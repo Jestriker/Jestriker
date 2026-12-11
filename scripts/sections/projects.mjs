@@ -154,17 +154,17 @@ function card(ctx, t, i) {
 }
 
 export function render(ctx) {
-  const out = { 'h-projects.svg': ctx.lib.header(ctx.C, ctx.no('projects'), "PROJECTS I'VE WORKED ON", ctx.C.green) };
+  const out = { 'h-projects.svg': ctx.lib.header(ctx.C, ctx.no('projects'), "MORE PROJECTS", ctx.C.green) };
   (ctx.tools ?? []).forEach((t, i) => (out[`tools/${slug(t.name)}.svg`] = card(ctx, t, i)));
   return out;
 }
 
 export function readme(ctx) {
-  const tools = ctx.tools ?? [];
+  const tools = (ctx.tools ?? []).filter(t => !(ctx.config.featured ?? []).includes(t.name));
   if (!tools.length) return '';
   const cells = tools.map((t) =>
     `<a href="${esc(t.url)}">${ctx.pic(`tools/${slug(t.name)}.svg`, `width="49%" alt="${esc(t.name)} — ${esc(t.tagline ?? '')}"`)}</a>`);
   const rows = [];
   for (let k = 0; k < cells.length; k += 2) rows.push(`<p align="center">\n  ${cells.slice(k, k + 2).join('\n  ')}\n</p>`);
-  return `<p align="center">${ctx.pic('h-projects.svg', `width="100%" alt="${ctx.no('projects')} // PROJECTS I'VE WORKED ON"`)}</p>\n${rows.join('\n')}`;
+  return `<p align="center">${ctx.pic('h-projects.svg', `width="100%" alt="${ctx.no('projects')} // MORE PROJECTS"`)}</p>\n${rows.join('\n')}`;
 }

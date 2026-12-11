@@ -217,7 +217,7 @@ export function render(ctx) {
   const tagStart = logoStart + 1.1;
   const role = config.profile.role;
   const roleX = 600 + (540 - role.length * 16 * 0.6) / 2;
-  const where = `${config.profile.location} · ${config.profile.site.replace('https://', '')}`;
+  const where = `@${config.profile.github} · ${config.profile.site.replace('https://', '')}`;
   const whereX = 600 + (540 - [...where].length * 13 * 0.6) / 2;
 
   // ── PRESS START ──

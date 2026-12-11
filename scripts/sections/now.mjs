@@ -1,10 +1,9 @@
-// NOW: what's on the bench right now — two animated "build in progress" panels (TeGriAi, Lumelyy).
+// Featured products with animated pixel icons.
 import { border, txt, toolSprite, px, pxW, wrap, findTool } from './_small.mjs';
 
 export const id = 'now';
 
 const W = 580, H = 220;
-const PICKS = ['TeGriAi', 'Lumelyy'];
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 function panel(ctx, tool, k) {
@@ -42,8 +41,8 @@ function panel(ctx, tool, k) {
     <rect width="${W}" height="${H}" fill="${C.bg}"/>
     <rect width="${W}" height="${H}" fill="url(#bg${u})"/>
     ${txt(MONO, 26, 28, `~/now/${slug(tool.name)}`, { size: 12, fill: C.muted })}
-    <rect x="${W - 26 - pxW('IN PROGRESS', 2) - 22}" y="16" width="12" height="12" fill="${C.warn}" class="led${u}"/>
-    ${px('IN PROGRESS', W - 26 - pxW('IN PROGRESS', 2), 15, 2, { fill: C.warn })}
+    <rect x="${W - 26 - pxW('FEATURED', 2) - 22}" y="16" width="12" height="12" fill="${C.warn}" class="led${u}"/>
+    ${px('FEATURED', W - 26 - pxW('FEATURED', 2), 15, 2, { fill: C.warn })}
     <rect x="${IX - 6}" y="${IY - 6}" width="${IW + 12}" height="${IW + 12}" fill="${C.shade}" fill-opacity="${C.name === 'dark' ? 0.5 : 0.06}" stroke="${A}" stroke-opacity=".45"/>
     <g clip-path="url(#ic${u})">
       ${toolSprite(tool.sprite, IX, IY, S, `ip${u}`, (x, y) => d(x + y))}
@@ -54,16 +53,16 @@ function panel(ctx, tool, k) {
     ${txt(MONO, IX, IY + IW + 30, host, { size: 12, fill: A })}
     <rect x="${BX - 3}" y="${BY - 3}" width="${BW + 6}" height="20" fill="none" stroke="${C.line}" stroke-width="2"/>
     ${cells}
-    <text x="${BX + BW + 14}" y="${BY + 12}" font-family="${MONO}" font-size="12" fill="${C.muted}">building<tspan>.</tspan><tspan opacity="0">.<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.33;.99;1" dur="1.5s" repeatCount="indefinite" calcMode="discrete"/></tspan><tspan opacity="0">.<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.66;.99;1" dur="1.5s" repeatCount="indefinite" calcMode="discrete"/></tspan></text>
+    <text x="${BX + BW + 14}" y="${BY + 12}" font-family="${MONO}" font-size="12" fill="${C.muted}">online<tspan>.</tspan><tspan opacity="0">.<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.33;.99;1" dur="1.5s" repeatCount="indefinite" calcMode="discrete"/></tspan><tspan opacity="0">.<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.66;.99;1" dur="1.5s" repeatCount="indefinite" calcMode="discrete"/></tspan></text>
     ${lib.crtOverlay(C, u, W, H)}
   </g>
   ${border(C, W, H, A, 0.35)}`;
-  return lib.svg(W, H, body, `Now building: ${tool.name} — ${tool.tagline ?? ''}`);
+  return lib.svg(W, H, body, `Featured: ${tool.name} — ${tool.tagline ?? ''}`);
 }
 
 export function render(ctx) {
-  const out = { 'h-now.svg': ctx.lib.header(ctx.C, ctx.no('now'), 'NOW') };
-  PICKS.forEach((n, k) => {
+  const out = { 'h-now.svg': ctx.lib.header(ctx.C, ctx.no('now'), 'FEATURED') };
+  (ctx.config.featured ?? []).forEach((n, k) => {
     const t = findTool(ctx.tools ?? [], n);
     if (t) out[`now/${slug(t.name)}.svg`] = panel(ctx, t, k);
   });
@@ -71,11 +70,11 @@ export function render(ctx) {
 }
 
 export function readme(ctx) {
-  const items = PICKS.map((n) => findTool(ctx.tools ?? [], n)).filter(Boolean);
+  const items = (ctx.config.featured ?? []).map((n) => findTool(ctx.tools ?? [], n)).filter(Boolean);
   if (!items.length) return '';
   const cards = items.map((t) =>
-    `<a href="${t.url}">${ctx.pic(`now/${slug(t.name)}.svg`, `width="49%" alt="${t.name} (in progress): ${String(t.tagline ?? '').replace(/"/g, '&quot;')}"`)}</a>`).join('\n');
-  return `<p align="center">${ctx.pic('h-now.svg', 'width="100%" alt="NOW"')}</p>
+    `<a href="${t.url}">${ctx.pic(`now/${slug(t.name)}.svg`, `width="49%" alt="${t.name} (featured): ${String(t.tagline ?? '').replace(/"/g, '&quot;')}"`)}</a>`).join('\n');
+  return `<p align="center">${ctx.pic('h-now.svg', 'width="100%" alt="Featured projects"')}</p>
 <p align="center">
 ${cards}
 </p>`;

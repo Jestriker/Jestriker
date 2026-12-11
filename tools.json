@@ -5,15 +5,122 @@
     "handle": "liam+",
     "site": "https://liam.plus",
     "role": "Cyber Security · Networking · Tool Builder",
-    "location": "Israel",
     "since": "2019-11-01"
   },
+  "featured": ["Vexy", "JustCode"],
   "layout": ["about", "now", "projects", "liamos", "activity", "stats", "shiplog", "security", "stack", "contact", "guestbook"],
   "stack": ["js", "ts", "py", "java", "c", "cs", "bash", "powershell", "html", "css", "mysql", "react", "nextjs", "tailwind", "nodejs", "express", "electron", "tauri", "discordjs", "gradle", "maven", "idea", "linux", "kali", "ubuntu", "debian", "nginx", "docker", "wireshark", "arduino", "cloudflare", "workers", "vercel", "supabase", "firebase", "mongodb", "redis", "git", "github", "githubactions", "vscode", "visualstudio", "figma", "blender", "ps", "pr", "ae", "npm", "pnpm", "notion"],
   "tools": [
     {
+      "name": "Vexy",
+      "tagline": "Discord verification that spots ban evasion without blocking people just because they share Wi-Fi.",
+      "url": "https://vexybot.com",
+      "tags": [
+        "discord",
+        "security",
+        "moderation"
+      ],
+      "accent": "#9c83ff",
+      "sprite": {
+        "palette": {
+          "a": "#15182d",
+          "b": "#9c83ff"
+        },
+        "rows": [
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aabbaaaaaaaabbaa",
+          "aabbaaaaaaaabbaa",
+          "aabbaaaaaaaabbaa",
+          "aabbaaaaaaaabbaa",
+          "aaaabbaaaabbaaaa",
+          "aaaabbaaaabbaaaa",
+          "aaaabbaaaabbaaaa",
+          "aaaabbaaaabbaaaa",
+          "aaaaaabbbbaaaaaa",
+          "aaaaaabbbbaaaaaa",
+          "aaaaaabbbbaaaaaa",
+          "aaaaaabbbbaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa"
+        ]
+      }
+    },
+    {
+      "name": "JustCode",
+      "tagline": "Run coding agents side by side, each with its own Git worktree, terminal and diff.",
+      "url": "https://justcode.liam.plus",
+      "tags": [
+        "desktop",
+        "git",
+        "ai"
+      ],
+      "accent": "#46daca",
+      "releasesRepo": "Jestriker/JustCode-releases",
+      "sprite": {
+        "palette": {
+          "a": "#15182d",
+          "b": "#46daca"
+        },
+        "rows": [
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaabbaaaaaaaaaa",
+          "aaaabbaaaaaaaaaa",
+          "aaaaaabbaaaaaaaa",
+          "aaaaaabbaaaaaaaa",
+          "aaaaaaaabbaaaaaa",
+          "aaaaaaaabbaaaaaa",
+          "aaaaaabbaaaaaaaa",
+          "aaaaaabbaaaaaaaa",
+          "aaaabbaaaaaaaaaa",
+          "aaaabbaaaaaaaaaa",
+          "aaaaaaaabbbbbbaa",
+          "aaaaaaaabbbbbbaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa"
+        ]
+      }
+    },
+    {
+      "name": "SkyMe",
+      "tagline": "A Fabric mod for Hypixel SkyBlock with a shared HUD editor, dungeon maps and highlight-only solvers.",
+      "url": "https://skyme.dev",
+      "tags": [
+        "minecraft",
+        "fabric",
+        "skyblock"
+      ],
+      "accent": "#70bcff",
+      "releasesRepo": "Jestriker/SkyMe-releases",
+      "sprite": {
+        "palette": {
+          "a": "#15182d",
+          "b": "#70bcff"
+        },
+        "rows": [
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaabbbbaaaaaa",
+          "aaaaaabbbbaaaaaa",
+          "aaaabbbbbbbbaaaa",
+          "aaaabbbbbbbbaaaa",
+          "aabbbbbbbbbbbbaa",
+          "aabbbbbbbbbbbbaa",
+          "bbbbbbbbbbbbbbbb",
+          "bbbbbbbbbbbbbbbb",
+          "aaaabbbbbbbbaaaa",
+          "aaaabbbbbbbbaaaa",
+          "aaaaaabbbbaaaaaa",
+          "aaaaaabbbbaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa"
+        ]
+      }
+    },
+    {
       "name": "JustPlugin",
-      "tagline": "The only essentials plugin you will ever need: 200+ commands, economy, teleports and moderation in one JAR. Native Folia.",
+      "tagline": "Manage a Minecraft server with 200+ commands for moderation, economy and teleportation. Native Folia support.",
       "url": "https://justplugin.liam.plus",
       "tags": ["minecraft", "java", "folia"],
       "accent": "#ff6b00",
@@ -33,7 +140,7 @@
     },
     {
       "name": "Parpar Executor",
-      "tagline": "Mission control for game servers.",
+      "tagline": "Set up and manage game servers, including FiveM, from a desktop app.",
       "url": "https://github.com/Jestriker/parpar-executor-releases/releases/latest",
       "tags": ["desktop", "devops", "gaming"],
       "accent": "#a78bfa",
@@ -69,7 +176,7 @@
     },
     {
       "name": "Liam vs. Zombies",
-      "tagline": "Browser survival game: WASD to move, Space to fight, and see how long Liam survives the horde.",
+      "tagline": "Survive the horde in your browser. Move with WASD or the arrow keys and attack with Space.",
       "url": "https://zombies.liam.plus",
       "tags": ["game", "browser", "arcade"],
       "accent": "#84cc16",
@@ -80,7 +187,7 @@
     },
     {
       "name": "TeGriAi",
-      "tagline": "The most Israeli place on the net — a Discord + YouTube community to play, chat and hang out.",
+      "tagline": "An Israeli Discord community for gamers with private voice rooms and a leaderboard.",
       "url": "https://tegriai.com",
       "tags": ["community", "discord", "youtube"],
       "accent": "#6b70ff",
@@ -91,7 +198,7 @@
     },
     {
       "name": "Lumelyy",
-      "tagline": "Brand site & store for Lumelyy Smooth — premium at-home IPL hair reduction.",
+      "tagline": "Online store for Lumelyy Smooth, an at-home IPL hair removal device.",
       "url": "https://lumelyy.com",
       "tags": ["e-commerce", "brand", "web"],
       "accent": "#c7a878",

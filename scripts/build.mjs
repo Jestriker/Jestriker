@@ -30,7 +30,13 @@ async function loadGitHub() {
 
   for (const t of tools) {
     if (!t.releasesRepo) continue;
-    const rel = (await gh(`repos/${t.releasesRepo}/releases?per_page=30`)) ?? [];
+    const rel = [];
+    for (let page = 1; ; page++) {
+      const batch = await gh(`repos/${t.releasesRepo}/releases?per_page=100&page=${page}`);
+      if (!Array.isArray(batch)) throw new Error(`Cannot refresh releases for ${t.name}`);
+      rel.push(...batch.filter(r => !r.draft));
+      if (batch.length < 100) break;
+    }
     releases += rel.length;
     downloads += rel.flatMap((r) => r.assets ?? []).reduce((n, a) => n + (a.download_count ?? 0), 0);
     if (rel[0]) t.live = { version: rel[0].tag_name, when: rel[0].published_at };

@@ -59,5 +59,5 @@ export function readme(ctx) {
   const [p, r, d, y] = values(ctx).map((i) => i[1]);
   return `${ctx.pic('h-stats.svg', `width="100%" alt="${ctx.no('stats')} // By the numbers"`)}
 
-${ctx.pic('stats.svg', `width="100%" alt="${p} projects · ${r} releases · ${d} downloads · ${y} years on GitHub"`)}`;
+${ctx.pic('stats.svg', `width="100%" alt="${p} projects · ${r} releases · ${d} downloads · ${y} years on GitHub"`)}\n\n<sub>Release and download totals cover GitHub release assets for ${ctx.tools.filter(t => t.releasesRepo).map(t => t.name).join(", ")}. Downloads count files, including updates.</sub>`;
 }

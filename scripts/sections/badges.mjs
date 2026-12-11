@@ -5,7 +5,6 @@ export const id = 'badges';
 const BADGES = [
   { name: 'liam-plus', url: 'https://img.shields.io/badge/liam.plus-enter_LiamOS-22ff88?style=for-the-badge&labelColor=050807', alt: 'liam.plus', href: 'https://liam.plus' },
   { name: 'cyber-security', url: 'https://img.shields.io/badge/cyber_security-networking-a78bfa?style=for-the-badge&labelColor=050807', alt: 'Cyber Security & Networking' },
-  { name: 'israel', url: 'https://img.shields.io/badge/based_in-Israel-38bdf8?style=for-the-badge&labelColor=050807', alt: 'Israel' },
 ];
 
 export async function data(env) {
