@@ -2,7 +2,7 @@
      Edit tools.json or scripts/sections/*, not the blocks below. -->
 
 <!-- section:hero:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=1d63c443"/><img src="assets/hero.svg?v=6238c7df" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=10722863"/><img src="assets/hero.svg?v=c01117fb" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
 <!-- section:hero:end -->
 
 <!-- section:badges:start -->
@@ -24,10 +24,10 @@
 <!-- section:now:start -->
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-now-light.svg?v=802790bd"/><img src="assets/h-now.svg?v=5e5bed54" width="100%" alt="Featured projects"/></picture></p>
 <p align="center">
-<a href="https://lumelyy.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/lumelyy-light.svg?v=f1503d4a"/><img src="assets/now/lumelyy.svg?v=cdbe1815" width="49%" alt="Lumelyy (featured): Online store for Lumelyy Smooth, an at-home IPL hair removal device."/></picture></a>
-<a href="https://vexybot.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/vexy-light.svg?v=95bf0d3a"/><img src="assets/now/vexy.svg?v=0db63fb6" width="49%" alt="Vexy (featured): Discord verification that spots ban evasion without blocking people just because they share Wi-Fi."/></picture></a>
-<a href="https://justcode.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/justcode-light.svg?v=8bcdf445"/><img src="assets/now/justcode.svg?v=3782496e" width="49%" alt="JustCode (featured): Run coding agents side by side, each with its own Git worktree, terminal and diff."/></picture></a>
-<a href="https://tegriai.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/tegriai-light.svg?v=ec6bf284"/><img src="assets/now/tegriai.svg?v=96891b99" width="49%" alt="TeGriAi (featured): An Israeli Discord community for gamers with private voice rooms and a leaderboard."/></picture></a>
+<a href="https://lumelyy.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/lumelyy-light.svg?v=9699cd5a"/><img src="assets/now/lumelyy.svg?v=80724d03" width="49%" alt="Lumelyy (featured): Online store for Lumelyy Smooth, an at-home IPL hair removal device."/></picture></a>
+<a href="https://vexybot.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/vexy-light.svg?v=a85d4419"/><img src="assets/now/vexy.svg?v=083f6554" width="49%" alt="Vexy (featured): Discord verification that spots ban evasion without blocking people just because they share Wi-Fi."/></picture></a>
+<a href="https://justcode.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/justcode-light.svg?v=d2d650dc"/><img src="assets/now/justcode.svg?v=1016205a" width="49%" alt="JustCode (featured): Run coding agents side by side, each with its own Git worktree, terminal and diff."/></picture></a>
+<a href="https://tegriai.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/tegriai-light.svg?v=8e5a40dd"/><img src="assets/now/tegriai.svg?v=84d7078c" width="49%" alt="TeGriAi (featured): An Israeli Discord community for gamers with private voice rooms and a leaderboard."/></picture></a>
 </p>
 <!-- section:now:end -->
 
@@ -36,8 +36,8 @@
 <!-- section:projects:start -->
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-projects-light.svg?v=60053755"/><img src="assets/h-projects.svg?v=b3e6d0b2" width="100%" alt="03 // MORE PROJECTS"/></picture></p>
 <p align="center">
-  <a href="https://tourits.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/tourits-light.svg?v=5feb5b29"/><img src="assets/tools/tourits.svg?v=16c5a40b" width="49%" alt="TourIts — Plan a trip day by day, map your stops and check exchange rates before changing money."/></picture></a>
-  <a href="https://skyme.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/skyme-light.svg?v=bb77aa9d"/><img src="assets/tools/skyme.svg?v=b4edda86" width="49%" alt="SkyMe — A Fabric mod for Hypixel SkyBlock with a shared HUD editor, dungeon maps and highlight-only solvers."/></picture></a>
+  <a href="https://tourits.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/tourits-light.svg?v=94e6c8ea"/><img src="assets/tools/tourits.svg?v=3b389d03" width="49%" alt="TourIts — Plan a trip day by day, map your stops and check exchange rates before changing money."/></picture></a>
+  <a href="https://skyme.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/skyme-light.svg?v=2c9b295d"/><img src="assets/tools/skyme.svg?v=8f722043" width="49%" alt="SkyMe — A Fabric mod for Hypixel SkyBlock with a shared HUD editor, dungeon maps and highlight-only solvers."/></picture></a>
 </p>
 <p align="center">
   <a href="https://justplugin.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/justplugin-light.svg?v=ff5a432d"/><img src="assets/tools/justplugin.svg?v=a3e2fdb9" width="49%" alt="JustPlugin — Manage a Minecraft server with 200+ commands for moderation, economy and teleportation. Native Folia support."/></picture></a>
@@ -67,7 +67,7 @@
 <!-- section:activity:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-activity-light.svg?v=1ccfe267"/><img src="assets/h-activity.svg?v=f9d83384" width="100%" alt="Activity"/></picture>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=00a0aec1"/><img src="assets/activity.svg?v=0db3245c" width="100%" alt="3657 commits in the last 6 months across 110 active days, rendered as a 3D pixel-art city"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=0061f6a4"/><img src="assets/activity.svg?v=b82c0790" width="100%" alt="3659 commits in the last 6 months across 110 active days, rendered as a 3D pixel-art city"/></picture></p>
 <!-- section:activity:end -->
 
 <br/>
@@ -123,5 +123,5 @@ Vexy patch notes · [v3.3.0](https://vexybot.com/changelog#v3.3.0) · [v3.2.0](h
 <!-- section:visitors:end -->
 
 <!-- section:footer:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=891780e6"/><img src="assets/footer.svg?v=c8cee4c5" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=5bd3ee4f"/><img src="assets/footer.svg?v=b097572f" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
 <!-- section:footer:end -->
