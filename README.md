@@ -2,7 +2,7 @@
      Edit tools.json or scripts/sections/*, not the blocks below. -->
 
 <!-- section:hero:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=827a4c77"/><img src="assets/hero.svg?v=9a661edd" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=7bec7844"/><img src="assets/hero.svg?v=72c0b788" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
 <!-- section:hero:end -->
 
 <!-- section:badges:start -->
@@ -24,8 +24,10 @@
 <!-- section:now:start -->
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-now-light.svg?v=802790bd"/><img src="assets/h-now.svg?v=5e5bed54" width="100%" alt="Featured projects"/></picture></p>
 <p align="center">
-<a href="https://vexybot.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/vexy-light.svg?v=0f1b686b"/><img src="assets/now/vexy.svg?v=df8422e3" width="49%" alt="Vexy (featured): Discord verification that spots ban evasion without blocking people just because they share Wi-Fi."/></picture></a>
-<a href="https://justcode.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/justcode-light.svg?v=388c3fe5"/><img src="assets/now/justcode.svg?v=8a258b6c" width="49%" alt="JustCode (featured): Run coding agents side by side, each with its own Git worktree, terminal and diff."/></picture></a>
+<a href="https://lumelyy.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/lumelyy-light.svg?v=f1503d4a"/><img src="assets/now/lumelyy.svg?v=cdbe1815" width="49%" alt="Lumelyy (featured): Online store for Lumelyy Smooth, an at-home IPL hair removal device."/></picture></a>
+<a href="https://vexybot.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/vexy-light.svg?v=95bf0d3a"/><img src="assets/now/vexy.svg?v=0db63fb6" width="49%" alt="Vexy (featured): Discord verification that spots ban evasion without blocking people just because they share Wi-Fi."/></picture></a>
+<a href="https://justcode.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/justcode-light.svg?v=8bcdf445"/><img src="assets/now/justcode.svg?v=3782496e" width="49%" alt="JustCode (featured): Run coding agents side by side, each with its own Git worktree, terminal and diff."/></picture></a>
+<a href="https://tegriai.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/tegriai-light.svg?v=ec6bf284"/><img src="assets/now/tegriai.svg?v=96891b99" width="49%" alt="TeGriAi (featured): An Israeli Discord community for gamers with private voice rooms and a leaderboard."/></picture></a>
 </p>
 <!-- section:now:end -->
 
@@ -46,10 +48,6 @@
   <a href="https://zombies.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/liam-vs-zombies-light.svg?v=0130a754"/><img src="assets/tools/liam-vs-zombies.svg?v=9415e386" width="49%" alt="Liam vs. Zombies — Survive the horde in your browser. Move with WASD or the arrow keys and attack with Space."/></picture></a>
 </p>
 <p align="center">
-  <a href="https://tegriai.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/tegriai-light.svg?v=f9bd9e5a"/><img src="assets/tools/tegriai.svg?v=37874ed8" width="49%" alt="TeGriAi — An Israeli Discord community for gamers with private voice rooms and a leaderboard."/></picture></a>
-  <a href="https://lumelyy.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/lumelyy-light.svg?v=1d6ec1ca"/><img src="assets/tools/lumelyy.svg?v=aeaa1659" width="49%" alt="Lumelyy — Online store for Lumelyy Smooth, an at-home IPL hair removal device."/></picture></a>
-</p>
-<p align="center">
   <a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/paint-light.svg?v=2a694b57"/><img src="assets/tools/paint.svg?v=7c2128ae" width="49%" alt="Paint — A paint app that runs right inside LiamOS — open it from the dock at liam.plus."/></picture></a>
 </p>
 <!-- section:projects:end -->
@@ -68,7 +66,7 @@
 <!-- section:activity:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-activity-light.svg?v=1ccfe267"/><img src="assets/h-activity.svg?v=f9d83384" width="100%" alt="Activity"/></picture>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=1f2f5a0e"/><img src="assets/activity.svg?v=109d5c4a" width="100%" alt="3655 commits in the last 6 months across 110 active days, rendered as a 3D pixel-art city"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=b93163f8"/><img src="assets/activity.svg?v=23096005" width="100%" alt="3656 commits in the last 6 months across 110 active days, rendered as a 3D pixel-art city"/></picture></p>
 <!-- section:activity:end -->
 
 <br/>
@@ -122,5 +120,5 @@
 <!-- section:visitors:end -->
 
 <!-- section:footer:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=2701eac1"/><img src="assets/footer.svg?v=182ee2c5" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=ab2bebbe"/><img src="assets/footer.svg?v=14f3f00e" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
 <!-- section:footer:end -->
