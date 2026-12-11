@@ -1,6 +1,8 @@
 // Featured products with animated pixel icons.
 import { border, txt, toolSprite, px, pxW, wrap, findTool } from './_small.mjs';
 
+import { scene } from './_scenes.mjs';
+
 export const id = 'now';
 
 const W = 580, H = 220;
@@ -21,8 +23,10 @@ function panel(ctx, tool, k) {
     `<rect x="${BX + i * CW + 1}" y="${BY + 1}" width="${CW - 2}" height="12" fill="${A}" class="cell${u}" style="animation-delay:${(i * 0.08 - 2.4 + k * 0.9).toFixed(2)}s"/>`).join('');
   const d = (i) => (0.15 + i * 0.012);
 
+  const delay = 2 + k * 0.6;
+  const sc = scene(tool, slug(tool.name), { a: A, D: delay, dark: C.name === 'dark', C });
   const body = `
-  <defs>${lib.crtDefs(C, u, W, H)}
+  <defs>${sc.defs}${lib.crtDefs(C, u, W, H)}
     <linearGradient id="bg${u}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${A}" stop-opacity=".13"/><stop offset=".65" stop-color="${C.bg}" stop-opacity="0"/></linearGradient>
     <clipPath id="ic${u}"><rect x="${IX}" y="${IY}" width="${IW}" height="${IW}"/></clipPath>
   </defs>
@@ -36,6 +40,10 @@ function panel(ctx, tool, k) {
     .scan${u}{animation:scan${u} 3.2s linear infinite}
     @keyframes scan${u}{0%{transform:translateY(0)}100%{transform:translateY(${IW}px)}}
     .fd${u}{opacity:0;animation:ip${u} .3s ease-out forwards}
+    ${sc.css}
+    .reveal${u}{opacity:0;animation:reveal${u} 12s linear ${delay}s infinite}
+    @keyframes reveal${u}{0%,50%,100%{opacity:0}2%,48%{opacity:1}}
+    @media (prefers-reduced-motion:reduce){.reveal${u},.scan${u}{display:none}.ip${u},.cell${u},.led${u},.fd${u}{animation:none;opacity:1}}
   </style>
   <g clip-path="url(#screen${u})">
     <rect width="${W}" height="${H}" fill="${C.bg}"/>
@@ -47,6 +55,10 @@ function panel(ctx, tool, k) {
     <g clip-path="url(#ic${u})">
       ${toolSprite(tool.sprite, IX, IY, S, `ip${u}`, (x, y) => d(x + y))}
       <rect x="${IX}" y="${IY - 6}" width="${IW}" height="3" fill="${A}" opacity=".55" class="scan${u}"/>
+      <g class="reveal${u}" transform="translate(${IX} ${IY}) scale(${IW / 30})" shape-rendering="crispEdges">
+        <rect width="30" height="30" fill="${C.bg}"/>
+        ${sc.body}
+      </g>
     </g>
     ${px(name, TX, 46, 4, { fill: A })}
     ${lines.map((l, i) => txt(MONO, TX, 94 + i * 20, l, { size: 13, fill: C.text, cls: `fd${u}`, style: `animation-delay:${(0.5 + i * 0.12).toFixed(2)}s` })).join('\n    ')}
