@@ -2,14 +2,13 @@
      Edit tools.json or scripts/sections/*, not the blocks below. -->
 
 <!-- section:hero:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=5692922f"/><img src="assets/hero.svg?v=7b2ce725" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=827a4c77"/><img src="assets/hero.svg?v=9a661edd" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
 <!-- section:hero:end -->
 
 <!-- section:badges:start -->
 <p align="center">
   <a href="https://liam.plus"><img src="assets/badges/liam-plus.svg?v=b8739750" alt="liam.plus"/></a>
   <img src="assets/badges/cyber-security.svg?v=f36425ac" alt="Cyber Security & Networking"/>
-  <img src="assets/badges/israel.svg?v=ed7f0747" alt="Israel"/>
 </p>
 <!-- section:badges:end -->
 
@@ -17,43 +16,46 @@
 
 <!-- section:about:start -->
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-about-light.svg?v=1ead0646"/><img src="assets/h-about.svg?v=7d8f29d0" width="100%" alt="HELLOWORLD"/></picture></p>
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg?v=9f578ade"/><img src="assets/about.svg?v=2b0eb8aa" width="100%" alt="whoami: Liam Abu. Builds tools, ships them, then tries to break them. Networks, security, game servers, pixels. Based in Israel, home at liam.plus."/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg?v=10d5e7e0"/><img src="assets/about.svg?v=ed8a703e" width="100%" alt="whoami: Liam Abu. Builds tools, ships them, then tries to break them. Security, coding tools, game servers, pixels. Home at liam.plus."/></picture></p>
 <!-- section:about:end -->
 
 <br/>
 
 <!-- section:now:start -->
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-now-light.svg?v=e0091904"/><img src="assets/h-now.svg?v=328181a3" width="100%" alt="NOW"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-now-light.svg?v=802790bd"/><img src="assets/h-now.svg?v=5e5bed54" width="100%" alt="Featured projects"/></picture></p>
 <p align="center">
-<a href="https://tegriai.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/tegriai-light.svg?v=f26449be"/><img src="assets/now/tegriai.svg?v=9e6618e3" width="49%" alt="TeGriAi (in progress): The most Israeli place on the net — a Discord + YouTube community to play, chat and hang out."/></picture></a>
-<a href="https://lumelyy.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/lumelyy-light.svg?v=f431f8cc"/><img src="assets/now/lumelyy.svg?v=1663a945" width="49%" alt="Lumelyy (in progress): Brand site & store for Lumelyy Smooth — premium at-home IPL hair reduction."/></picture></a>
+<a href="https://vexybot.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/vexy-light.svg?v=0f1b686b"/><img src="assets/now/vexy.svg?v=df8422e3" width="49%" alt="Vexy (featured): Discord verification that spots ban evasion without blocking people just because they share Wi-Fi."/></picture></a>
+<a href="https://justcode.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/now/justcode-light.svg?v=388c3fe5"/><img src="assets/now/justcode.svg?v=8a258b6c" width="49%" alt="JustCode (featured): Run coding agents side by side, each with its own Git worktree, terminal and diff."/></picture></a>
 </p>
 <!-- section:now:end -->
 
 <br/>
 
 <!-- section:projects:start -->
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-projects-light.svg?v=bfec8341"/><img src="assets/h-projects.svg?v=9440d1a9" width="100%" alt="03 // PROJECTS I'VE WORKED ON"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-projects-light.svg?v=60053755"/><img src="assets/h-projects.svg?v=b3e6d0b2" width="100%" alt="03 // MORE PROJECTS"/></picture></p>
 <p align="center">
-  <a href="https://justplugin.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/justplugin-light.svg?v=e81db5aa"/><img src="assets/tools/justplugin.svg?v=fe61a56f" width="49%" alt="JustPlugin — The only essentials plugin you will ever need: 200+ commands, economy, teleports and moderation in one JAR. Native Folia."/></picture></a>
-  <a href="https://github.com/Jestriker/justmic-releases/releases/latest"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/justmic-light.svg?v=b7214002"/><img src="assets/tools/justmic.svg?v=7465e055" width="49%" alt="JustMic — Virtual microphone with a studio chain, soundboard and voice changer."/></picture></a>
+  <a href="https://skyme.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/skyme-light.svg?v=8b66c4fd"/><img src="assets/tools/skyme.svg?v=8a91749e" width="49%" alt="SkyMe — A Fabric mod for Hypixel SkyBlock with a shared HUD editor, dungeon maps and highlight-only solvers."/></picture></a>
+  <a href="https://justplugin.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/justplugin-light.svg?v=18250053"/><img src="assets/tools/justplugin.svg?v=022b18d3" width="49%" alt="JustPlugin — Manage a Minecraft server with 200+ commands for moderation, economy and teleportation. Native Folia support."/></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Jestriker/parpar-executor-releases/releases/latest"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/parpar-executor-light.svg?v=7e76df2b"/><img src="assets/tools/parpar-executor.svg?v=ef882dab" width="49%" alt="Parpar Executor — Mission control for game servers."/></picture></a>
-  <a href="https://tools.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/liam-s-tools-light.svg?v=c044809a"/><img src="assets/tools/liam-s-tools.svg?v=41527e41" width="49%" alt="Liam&#39;s Tools — One place for all the little utilities: security checks, digital footprint, password tools, converters and secure note sharing."/></picture></a>
+  <a href="https://github.com/Jestriker/justmic-releases/releases/latest"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/justmic-light.svg?v=f907eda6"/><img src="assets/tools/justmic.svg?v=08dbf807" width="49%" alt="JustMic — Virtual microphone with a studio chain, soundboard and voice changer."/></picture></a>
+  <a href="https://github.com/Jestriker/parpar-executor-releases/releases/latest"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/parpar-executor-light.svg?v=826b8bbf"/><img src="assets/tools/parpar-executor.svg?v=919e82f4" width="49%" alt="Parpar Executor — Set up and manage game servers, including FiveM, from a desktop app."/></picture></a>
 </p>
 <p align="center">
-  <a href="https://zombies.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/liam-vs-zombies-light.svg?v=c83ca1e7"/><img src="assets/tools/liam-vs-zombies.svg?v=dcfa60b7" width="49%" alt="Liam vs. Zombies — Browser survival game: WASD to move, Space to fight, and see how long Liam survives the horde."/></picture></a>
-  <a href="https://tegriai.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/tegriai-light.svg?v=fea6bddd"/><img src="assets/tools/tegriai.svg?v=c4b91920" width="49%" alt="TeGriAi — The most Israeli place on the net — a Discord + YouTube community to play, chat and hang out."/></picture></a>
+  <a href="https://tools.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/liam-s-tools-light.svg?v=6ca3857a"/><img src="assets/tools/liam-s-tools.svg?v=67de266d" width="49%" alt="Liam&#39;s Tools — One place for all the little utilities: security checks, digital footprint, password tools, converters and secure note sharing."/></picture></a>
+  <a href="https://zombies.liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/liam-vs-zombies-light.svg?v=0130a754"/><img src="assets/tools/liam-vs-zombies.svg?v=9415e386" width="49%" alt="Liam vs. Zombies — Survive the horde in your browser. Move with WASD or the arrow keys and attack with Space."/></picture></a>
 </p>
 <p align="center">
-  <a href="https://lumelyy.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/lumelyy-light.svg?v=dd08dc5f"/><img src="assets/tools/lumelyy.svg?v=5287d912" width="49%" alt="Lumelyy — Brand site &amp; store for Lumelyy Smooth — premium at-home IPL hair reduction."/></picture></a>
-  <a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/paint-light.svg?v=190ba0bc"/><img src="assets/tools/paint.svg?v=52495928" width="49%" alt="Paint — A paint app that runs right inside LiamOS — open it from the dock at liam.plus."/></picture></a>
+  <a href="https://tegriai.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/tegriai-light.svg?v=f9bd9e5a"/><img src="assets/tools/tegriai.svg?v=37874ed8" width="49%" alt="TeGriAi — An Israeli Discord community for gamers with private voice rooms and a leaderboard."/></picture></a>
+  <a href="https://lumelyy.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/lumelyy-light.svg?v=1d6ec1ca"/><img src="assets/tools/lumelyy.svg?v=aeaa1659" width="49%" alt="Lumelyy — Online store for Lumelyy Smooth, an at-home IPL hair removal device."/></picture></a>
+</p>
+<p align="center">
+  <a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/tools/paint-light.svg?v=2a694b57"/><img src="assets/tools/paint.svg?v=7c2128ae" width="49%" alt="Paint — A paint app that runs right inside LiamOS — open it from the dock at liam.plus."/></picture></a>
 </p>
 <!-- section:projects:end -->
 
 <!-- section:snake:start -->
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg?v=0f245b2c"/><img src="assets/snake.svg?v=2db15c00" width="100%" alt="A pixel snake spelling project names crawls across the page"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg?v=83903e66"/><img src="assets/snake.svg?v=d8593f99" width="100%" alt="A pixel snake spelling project names crawls across the page"/></picture></p>
 <!-- section:snake:end -->
 
 <!-- section:liamos:start -->
@@ -66,7 +68,7 @@
 <!-- section:activity:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-activity-light.svg?v=1ccfe267"/><img src="assets/h-activity.svg?v=f9d83384" width="100%" alt="Activity"/></picture>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=078dab5c"/><img src="assets/activity.svg?v=8d1e1fda" width="100%" alt="3652 commits in the last 6 months across 109 active days, rendered as a 3D pixel-art city"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=1f2f5a0e"/><img src="assets/activity.svg?v=109d5c4a" width="100%" alt="3655 commits in the last 6 months across 110 active days, rendered as a 3D pixel-art city"/></picture></p>
 <!-- section:activity:end -->
 
 <br/>
@@ -74,7 +76,9 @@
 <!-- section:stats:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-stats-light.svg?v=1fb7e944"/><img src="assets/h-stats.svg?v=145a13d3" width="100%" alt="06 // By the numbers"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=8efd47cc"/><img src="assets/stats.svg?v=fc944224" width="100%" alt="8 projects · 13 releases · 38 downloads · 7 years on GitHub"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=39ba31a2"/><img src="assets/stats.svg?v=e7911a2c" width="100%" alt="11 projects · 151 releases · 853 downloads · 7 years on GitHub"/></picture>
+
+<sub>Release and download totals cover GitHub release assets for JustCode, SkyMe, JustMic, Parpar Executor. Downloads count files, including updates.</sub>
 <!-- section:stats:end -->
 
 <br/>
@@ -82,7 +86,7 @@
 <!-- section:shiplog:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-shiplog-light.svg?v=d421fcbc"/><img src="assets/h-shiplog.svg?v=0e7d71f6" width="100%" alt="07 // Ship log"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/shiplog-light.svg?v=be20f572"/><img src="assets/shiplog.svg?v=9e5cafa8" width="100%" alt="Ship log — latest releases and pushes"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/shiplog-light.svg?v=a3f3f3c3"/><img src="assets/shiplog.svg?v=8e2f1b24" width="100%" alt="Ship log — latest releases and pushes"/></picture>
 <!-- section:shiplog:end -->
 
 <br/>
@@ -118,5 +122,5 @@
 <!-- section:visitors:end -->
 
 <!-- section:footer:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=df5010ff"/><img src="assets/footer.svg?v=dbf603c5" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=2701eac1"/><img src="assets/footer.svg?v=182ee2c5" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
 <!-- section:footer:end -->

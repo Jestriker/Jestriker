@@ -1,47 +1,47 @@
 {
  "events": [
   {
-   "when": "2026-11-17T18:02:26Z",
-   "kind": "push",
-   "label": "SkyMe-releases"
-  },
-  {
-   "when": "2026-10-10T01:22:08Z",
-   "kind": "push",
-   "label": "JustCode-releases"
-  },
-  {
-   "when": "2026-09-19T15:32:07Z",
+   "when": "2026-11-17T18:02:27Z",
    "kind": "release",
-   "label": "JustMic v1.5.0"
+   "label": "SkyMe v1.37.4"
   },
   {
-   "when": "2026-09-19T14:44:43Z",
+   "when": "2026-11-16T18:13:16Z",
    "kind": "release",
-   "label": "JustMic v1.4.0"
+   "label": "SkyMe v1.37.3"
   },
   {
-   "when": "2026-09-15T21:47:58Z",
+   "when": "2026-11-10T00:25:55Z",
    "kind": "release",
-   "label": "JustMic v1.3.2"
+   "label": "SkyMe v1.37.2"
   },
   {
-   "when": "2026-09-15T21:21:34Z",
+   "when": "2026-11-09T22:08:33Z",
    "kind": "release",
-   "label": "JustMic v1.3.1"
+   "label": "SkyMe v1.37.1"
   },
   {
-   "when": "2026-08-18T19:02:47Z",
+   "when": "2026-10-10T01:22:09Z",
    "kind": "release",
-   "label": "Parpar Executor v0.2.0"
+   "label": "JustCode v0.4.0"
   },
   {
-   "when": "2026-07-28T00:05:55Z",
+   "when": "2026-10-09T15:15:23Z",
    "kind": "release",
-   "label": "Parpar Executor v0.1.0"
+   "label": "JustCode v0.3.1"
+  },
+  {
+   "when": "2026-10-09T13:14:08Z",
+   "kind": "release",
+   "label": "JustCode v0.3.0"
+  },
+  {
+   "when": "2026-10-08T18:08:10Z",
+   "kind": "release",
+   "label": "JustCode v0.2.0"
   }
  ],
- "releases": 13,
- "downloads": 38,
+ "releases": 151,
+ "downloads": 853,
  "years": 7
 }
