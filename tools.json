@@ -20,27 +20,27 @@
         "security",
         "moderation"
       ],
-      "accent": "#9c83ff",
+      "accent": "#3ddc97",
       "sprite": {
         "palette": {
-          "a": "#15182d",
-          "b": "#9c83ff"
+          "a": "#3ddc97",
+          "b": "#04130c"
         },
         "rows": [
           "aaaaaaaaaaaaaaaa",
           "aaaaaaaaaaaaaaaa",
-          "aabbaaaaaaaabbaa",
-          "aabbaaaaaaaabbaa",
-          "aabbaaaaaaaabbaa",
-          "aabbaaaaaaaabbaa",
-          "aaaabbaaaabbaaaa",
-          "aaaabbaaaabbaaaa",
-          "aaaabbaaaabbaaaa",
-          "aaaabbaaaabbaaaa",
-          "aaaaaabbbbaaaaaa",
-          "aaaaaabbbbaaaaaa",
-          "aaaaaabbbbaaaaaa",
-          "aaaaaabbbbaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaabaaaaaaaaaa",
+          "aaaabbaaaaaaaaaa",
+          "aabbbbaaaaaabbaa",
+          "aabbbaaaaaabbaaa",
+          "aabbaaaaabbbaaaa",
+          "aabbaaabbbbaaaaa",
+          "aabbbaaabbaaaaaa",
+          "aaabbbabbaaaaaaa",
+          "aaaabbbbaaaaaaaa",
+          "aaaaabbaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa",
           "aaaaaaaaaaaaaaaa",
           "aaaaaaaaaaaaaaaa"
         ]
@@ -55,30 +55,33 @@
         "git",
         "ai"
       ],
-      "accent": "#46daca",
+      "accent": "#8274ff",
       "releasesRepo": "Jestriker/JustCode-releases",
       "sprite": {
         "palette": {
-          "a": "#15182d",
-          "b": "#46daca"
+          "a": "#4333c3",
+          "b": "#5b4cf0",
+          "c": "#238eed",
+          "d": "#18b6d6",
+          "w": "#ffffff"
         },
         "rows": [
           "aaaaaaaaaaaaaaaa",
           "aaaaaaaaaaaaaaaa",
-          "aaaabbaaaaaaaaaa",
-          "aaaabbaaaaaaaaaa",
-          "aaaaaabbaaaaaaaa",
-          "aaaaaabbaaaaaaaa",
-          "aaaaaaaabbaaaaaa",
-          "aaaaaaaabbaaaaaa",
-          "aaaaaabbaaaaaaaa",
-          "aaaaaabbaaaaaaaa",
-          "aaaabbaaaaaaaaaa",
-          "aaaabbaaaaaaaaaa",
-          "aaaaaaaabbbbbbaa",
-          "aaaaaaaabbbbbbaa",
-          "aaaaaaaaaaaaaaaa",
-          "aaaaaaaaaaaaaaaa"
+          "aaaaaaaaaaaawaaa",
+          "aaaaaaaaaaawwwaa",
+          "aaawaaaaaaaawaaa",
+          "aaawwbbbbbbbbbbb",
+          "aaaawwbbbbbbbbbb",
+          "aaaaawwbbbbbbbbc",
+          "aaaawwbbbbbbbbcc",
+          "aaawwbbbbbbbbccc",
+          "aaawbbbwwwwwcccc",
+          "bbbbbbbbbbbccccc",
+          "bbbbbbbbbccccccd",
+          "bbbbbbbcccccccdd",
+          "bbbbbcccccccdddd",
+          "bbbcccccccdddddd"
         ]
       }
     },
@@ -87,7 +90,33 @@
       "tagline": "Plan a trip day by day, map your stops and check exchange rates before changing money.",
       "url": "https://tourits.app",
       "tags": ["travel", "mobile", "maps"],
-      "accent": "#28c4bd"
+      "accent": "#ff6038",
+      "sprite": {
+        "palette": {
+          "a": "#15223e",
+          "w": "#f4eee5",
+          "r": "#ff6038",
+          "g": "#bdbab9"
+        },
+        "rows": [
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaawwwwaaa",
+          "aaawwwwwwwgwrwaa",
+          "aawwwwwwwwwwrwaa",
+          "aawwaaaaawgwraaa",
+          "aaawwwaawwwwwwaa",
+          "aaawwwaawwgwrwaa",
+          "aawwwwaawwwwwwaa",
+          "aawwwwaawwgwrwaa",
+          "aaawwwwwwwwwwaaa",
+          "aaawwwwwaaaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa"
+        ]
+      }
     },
     {
       "name": "SkyMe",
@@ -98,28 +127,33 @@
         "fabric",
         "skyblock"
       ],
-      "accent": "#70bcff",
+      "accent": "#58bfff",
       "releasesRepo": "Jestriker/SkyMe-releases",
       "sprite": {
         "palette": {
-          "a": "#15182d",
-          "b": "#70bcff"
+          "a": "#285cca",
+          "b": "#4094e5",
+          "c": "#56c8fd",
+          "w": "#fffaff",
+          "g": "#78c44b",
+          "d": "#795236",
+          "h": "#9a6747"
         },
         "rows": [
-          "aaaaaaaaaaaaaaaa",
-          "aaaaaaaaaaaaaaaa",
-          "aaaaaabbbbaaaaaa",
-          "aaaaaabbbbaaaaaa",
-          "aaaabbbbbbbbaaaa",
-          "aaaabbbbbbbbaaaa",
-          "aabbbbbbbbbbbbaa",
-          "aabbbbbbbbbbbbaa",
+          "cccccccccccccccc",
+          "cccccccccccwwccc",
+          "ccwwccccccwwwwcc",
+          "cwwwwccccccccccc",
           "bbbbbbbbbbbbbbbb",
+          "bbbwwwwbwbbbwbbb",
+          "bbbwbbbbwwbwwbbb",
+          "bbbwwwwbwbwbwbbb",
+          "bbbbbbwbwbbbwbbb",
+          "bbbwwwwbwbbbwbbb",
           "bbbbbbbbbbbbbbbb",
-          "aaaabbbbbbbbaaaa",
-          "aaaabbbbbbbbaaaa",
-          "aaaaaabbbbaaaaaa",
-          "aaaaaabbbbaaaaaa",
+          "aaggggggggggggaa",
+          "aaadhdhdhdhdhaaa",
+          "aaaadhdhdhdhaaaa",
           "aaaaaaaaaaaaaaaa",
           "aaaaaaaaaaaaaaaa"
         ]
@@ -143,7 +177,32 @@
       "url": "https://github.com/Jestriker/justmic-releases/releases/latest",
       "tags": ["desktop", "audio", "dsp"],
       "accent": "#22ff88",
-      "releasesRepo": "Jestriker/justmic-releases"
+      "releasesRepo": "Jestriker/justmic-releases",
+      "sprite": {
+        "palette": {
+          "a": "#0b1c20",
+          "b": "#22ff88",
+          "w": "#c6ffe6"
+        },
+        "rows": [
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaabbbbaaaaaa",
+          "aaaaabwwwbbaaaaa",
+          "aaaaabbbbbbaaaaa",
+          "aaaaabwwwbbaaaaa",
+          "aaababbbbbbabaaa",
+          "aaababwwwbbabaaa",
+          "aaababbbbbbabaaa",
+          "aaabaabbbbaabaaa",
+          "aaaabaaaaaabaaaa",
+          "aaaaabbbbbbaaaaa",
+          "aaaaaaabbaaaaaaa",
+          "aaaaabbbbbbaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa"
+        ]
+      }
     },
     {
       "name": "Parpar Executor",
@@ -151,7 +210,33 @@
       "url": "https://github.com/Jestriker/parpar-executor-releases/releases/latest",
       "tags": ["desktop", "devops", "gaming"],
       "accent": "#a78bfa",
-      "releasesRepo": "Jestriker/parpar-executor-releases"
+      "releasesRepo": "Jestriker/parpar-executor-releases",
+      "sprite": {
+        "palette": {
+          "a": "#16102c",
+          "b": "#a78bfa",
+          "g": "#52f7b4",
+          "w": "#eeeaff"
+        },
+        "rows": [
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aabbbbbbbbbbbbaa",
+          "aabawwwaaaagabaa",
+          "aabbbbbbbbbbbbaa",
+          "aaaaaaaaaaaaaaaa",
+          "aabbbbbbbbbbbbaa",
+          "aabawwwaaaagabaa",
+          "aabbbbbbbbbbbbaa",
+          "aaaaaaaaaaaaaaaa",
+          "aabbbbbbbbbbbbaa",
+          "aabawwwaaaagabaa",
+          "aabbbbbbbbbbbbaa",
+          "aaabaaaaaaaabaaa",
+          "aaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaa"
+        ]
+      }
     },
     {
       "name": "Liam's Tools",

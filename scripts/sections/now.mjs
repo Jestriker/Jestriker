@@ -11,6 +11,7 @@ const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g
 function panel(ctx, tool, k) {
   const { C, MONO, lib } = ctx;
   const A = tool.accent ?? C.green;
+  const labelColor = C.name === 'light' ? ({ Vexy: '#09663f', JustCode: '#4431ab' }[tool.name] ?? A) : A;
   const u = `nw${k}`;
   const S = 6, IX = 26, IY = 44, IW = 16 * S;
   const name = tool.name.toUpperCase();
@@ -60,9 +61,9 @@ function panel(ctx, tool, k) {
         ${sc.body}
       </g>
     </g>
-    ${px(name, TX, 46, 4, { fill: A })}
+    ${px(name, TX, 46, 4, { fill: labelColor })}
     ${lines.map((l, i) => txt(MONO, TX, 94 + i * 20, l, { size: 13, fill: C.text, cls: `fd${u}`, style: `animation-delay:${(0.5 + i * 0.12).toFixed(2)}s` })).join('\n    ')}
-    ${txt(MONO, IX, IY + IW + 30, host, { size: 12, fill: A })}
+    ${txt(MONO, IX, IY + IW + 30, host, { size: 12, fill: labelColor })}
     <rect x="${BX - 3}" y="${BY - 3}" width="${BW + 6}" height="20" fill="none" stroke="${C.line}" stroke-width="2"/>
     ${cells}
     <text x="${BX + BW + 14}" y="${BY + 12}" font-family="${MONO}" font-size="12" fill="${C.muted}">online<tspan>.</tspan><tspan opacity="0">.<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.33;.99;1" dur="1.5s" repeatCount="indefinite" calcMode="discrete"/></tspan><tspan opacity="0">.<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.66;.99;1" dur="1.5s" repeatCount="indefinite" calcMode="discrete"/></tspan></text>

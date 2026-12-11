@@ -403,58 +403,67 @@ function sequence(D, base, draw) {
 }
 
 function vexy({ D }) {
-  const mint = '#3ddc97', ink = '#092b25';
-  const shield = art([
-    '.......XX.......','.....XXXXXX.....','..XXXXXXXXXXXX..','XXXXXXXXXXXXXXXX',
-    'XX............XX','XX............XX','XX............XX','XX............XX',
-    'XX............XX','XX............XX','.XX..........XX.','.XX..........XX.',
-    '..XX........XX..','...XX......XX...','....XX....XX....','.....XXXXXX.....','.......XX.......',
-  ], 7, 6, { X: mint });
-  const user = art(['..XXX..','..XXX..','..XXX..','.......','.XXXXX.','XXXXXXX'], 12, 10, { X: '#defcf1' });
-  const check = art(['.......XX','......XX.','.....XX..','XX..XX...','.XXXX....','..XX.....'], 11, 10, { X: mint });
-  return sequence(D, box(0,0,30,30,ink) + shield, i =>
-    i < 7 ? user + box(4, 6 + i*2, 22, 1, '#ebff88') + box(4, 7 + i*2, 22, 2, mint, ' opacity=".3"')
-      : check + tiny('OK', 12, 24, mint) + (i % 2 ? dots([[4,8],[26,15],[5,20],[23,23]], '#fff') : ''));
+  const mint = '#3ddc97', ink = '#04130c';
+  // Discord member verification, ending on Vexy's own angular check mark.
+  const avatar = art(['..WWW..','.WWWWW.','.WWWWW.','..WWW..','.......','.WWWWW.','WWWWWWW'], 12, 9, { W: '#e5fff2' });
+  const mark = '<path fill="#04130c" transform="translate(5 6) scale(.02)" d="M0 155 270 0 270 232 153 302 153 510 373 697 469 592 341 427 482 427 540 477 800 124 1000 124 363 890 0 571Z"/>';
+  const frame = '<path d="M5 10V6H9M21 6H25V10M5 16V20H9M21 20H25V16" stroke="#3ddc97" stroke-width="2" fill="none"/>';
+  return sequence(D, box(0,0,30,30,ink), i => {
+    if (i < 6) return frame + avatar + box(4,7+2*i,23,2,mint,' opacity=".7"')
+      + [0,1,2,3,4,5].map(k => box(6+k*3,24,2,2,k<=i ? mint : '#165343')).join('');
+    if (i < 8) return frame + art(['.......XX','......XX.','.....XX..','XX..XX...','.XXXX....','..XX.....'],11,10,{X:mint}) + tiny('OK',12,23,mint);
+    return box(0,0,30,30,mint) + mark + (i===8 ? dots([[4,4],[26,6],[23,23],[6,20]],'#fff') : '');
+  });
 }
 
 function justcode({ D }) {
-  const blue = '#88bcff', green = '#64efb3';
-  const panes = [1,16].map((x,j) => box(x,3,13,16,'#202842') + box(x,3,13,2,j ? blue : green)
+  const blue = '#35d6f5', green = '#64efb3';
+  const panes = [1,16].map((x,j) => box(x,3,13,16,'#202842') + box(x,3,13,2,j ? blue : '#8274ff')
     + tiny('>',x+1,7,j ? blue : green)).join('');
   const branch = '<path d="M7 19v4h15v-4M15 23v3" stroke="#98abcb" fill="none"/>';
-  return sequence(D, box(0,0,30,30,'#0f1122') + panes + branch, i => {
+  return sequence(D, box(0,0,30,30,'#20195a') + panes + branch, i => {
     const lines = [1,16].map((x,j) => {
       const n = Math.min(6, Math.max(0,i-j*2));
       return box(x+5,9,1+n,1,'#fff') + (n>2 ? box(x+2,13,n+1,1,'#ff808c') : '')
         + (n>4 ? box(x+2,16,9,1,green) : '') + (n<6 ? box(x+6+n,8,1,3,blue) : '');
     }).join('');
-    return lines + (i>=8 ? box(6,21,18,4,'#0f1122') + tiny('OK',12,23,green)
+    return lines + (i>=8 ? box(6,21,18,4,'#20195a') + tiny('OK',12,23,green) + art(['..X..','..X..','XXXXX','..X..','..X..'],22,22,{X:'#fff'})
       : box(6,20,3,3,i>=6 ? green : blue) + box(21,20,3,3,blue));
   });
 }
 
 function tourits({ D }) {
-  const map = box(0,0,30,30,'#193d4c') + '<path d="M0 0H30V5H24V8H21V12H15V20H10V26H5V30H0Z" fill="#277060"/>'
-    + '<path d="M0 9H9V0M0 16H18V30M24 0V30M0 25H30" stroke="#ffffff" opacity=".15" fill="none"/>';
-  const stops = [[3,22],[5,20],[7,18],[9,18],[11,18],[13,16],[15,14],[17,12],[19,10],[21,9],[23,9]];
-  return sequence(D, map + box(2,21,4,4,'#ffbe6e'), i => {
-    const [x,y] = stops[Math.min(i,10)];
-    return dots(stops.slice(0,i),'#fff') + art(['.XXX.','XXXXX','XX.XX','XXXXX','.XXX.','..X..'],x-2,y-5,{X:'#ff775c'})
-      + (i>=10 ? dots([[19,4],[27,6],[25,12],[21,3]],'#ffe778') : '');
+  // From the boarding pass to a palm-lined beach at sunset.
+  const sea = box(0,0,30,30,'#15223e') + box(0,17,30,13,'#1584a7')
+    + art(['..SSSS..','.SSSSSS.','SSSSSSSS','SSSSSSSS','SSSSSSSS'],20,12,{S:'#ff6038'})
+    + art(['.....BBBBBBBBB....','..BBBBBBBBBBBBBB..','BBBBBBBBBBBBBBBBBB'],12,23,{B:'#ffd48b'});
+  const palm = art(['.GGGG..GGGG.','GGGGGGGGGGGG','G..GGGGG...G','..GGGBGGG...','..G..BB.G...','......B.....','......BB....','.......B....','.......B....'],14,15,
+    {G:'#70edb0',B:'#a9663e'});
+  const flight = [[0,14],[2,12],[4,10],[6,8],[8,6],[10,5],[12,4],[14,4],[16,5],[18,6],[20,8],[22,10]];
+  return sequence(D, sea + palm, i => {
+    const [x,y] = flight[i];
+    const jet = art(['..WW....','...WW...','R..WWW..','WWWWWWWW','...WWW..','..WWW...','..WW....'],x,y-3,{W:'#f5eee4',R:'#ff6038'});
+    return dots(flight.slice(0,i),'#ff865e') + jet
+      + box(1+i%4,20,5,1,'#a6f6ff') + box(7-i%3,26,4,1,'#a6f6ff') + box(23+i%3,19,3,1,'#a6f6ff');
   });
 }
 
 function skyme({ D }) {
-  const sky = box(0,0,30,30,'#224677') + dots([[4,5],[12,3],[20,8],[26,4],[3,17],[25,24]],'#fff');
+  const sky = box(0,0,30,30,'#266ac8') + dots([[4,5],[12,3],[20,8],[26,4],[3,17],[25,24]],'#fff');
   const island = art(['gggggggggggggggggg','GGGGGGGGGGGGGGGGGG','.bbbbbbbBbbbbbbbb.','..BbbbBbbbbbbBbb..','....bbbbbBbbbB....','.....BbbbBbb......','.......bbbB.......','........BB........'],6,16,
     {g:'#bbf666',G:'#58ad44',b:'#98644b',B:'#663d39'});
   return sequence(D,sky,i => {
     const y = [0,-1,-2,-1,0,1][i%6];
-    return '<g transform="translate(0 '+y+')">' + island
+    // SkyBlock HUD tracks a highlighted collectible above the grass island.
+    const hud = box(1,1,9,4,'#193960') + art(['R.R.R.R','RRR.RRR','.R...R.'],2,2,{R:'#ff878e'})
+      + box(20,1,9,6,'#15396c') + box(21,2,3,2,'#54cf8b') + box(24,3,2,1,'#fff')
+      + box(26,3,2,3,'#9b81fc') + box(21+Math.floor(i/2),3,1,1,'#ffdd60');
+    const target = i>=5 ? '<path d="M16 10V8H18M21 8H23V10M16 13V15H18M21 15H23V13" transform="translate(0 '+(2*y)+')" fill="none" stroke="#fff474"/>' : '';
+    return hud + target + '<g transform="translate(0 '+y+')">' + island
       + art(['..GGG..','.GGggG.','GGggGGG','.GGGGG.','...b...','...b...'],7,10,{G:'#287753',g:'#65d457',b:'#8a4b38'})
       + art(['..X..','.XXX.','XXWXX','.XXX.','..X..'],17,9+y,{X:'#57eaff',W:'#fff'})
       + '</g>' + box(2,27,26,1,'#16253c') + box(2,27,2+2*i,1,'#8df77a')
-      + box(3+i,6,5,1,'#d1eeff');
+      + box(3+i,7,5,1,'#d1eeff');
   });
 }
 
