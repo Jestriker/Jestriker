@@ -2,7 +2,7 @@
      Edit tools.json or scripts/sections/*, not the blocks below. -->
 
 <!-- section:hero:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=8285244c"/><img src="assets/hero.svg?v=7358ad71" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=bcf4ec50"/><img src="assets/hero.svg?v=b907e78f" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
 <!-- section:hero:end -->
 
 <!-- section:badges:start -->
@@ -67,7 +67,7 @@
 <!-- section:activity:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-activity-light.svg?v=1ccfe267"/><img src="assets/h-activity.svg?v=f9d83384" width="100%" alt="Activity"/></picture>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=ae97909e"/><img src="assets/activity.svg?v=4e28444d" width="100%" alt="3646 commits in the last 6 months across 108 active days, rendered as a 3D pixel-art city"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=f76c284f"/><img src="assets/activity.svg?v=ae873352" width="100%" alt="3646 commits in the last 6 months across 108 active days, rendered as a 3D pixel-art city"/></picture></p>
 <!-- section:activity:end -->
 
 <br/>
@@ -75,7 +75,7 @@
 <!-- section:stats:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-stats-light.svg?v=1fb7e944"/><img src="assets/h-stats.svg?v=145a13d3" width="100%" alt="06 // By the numbers"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=50d5bb61"/><img src="assets/stats.svg?v=a3f6fbdc" width="100%" alt="12 projects · 151 releases · 854 downloads · 7 years on GitHub"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=549444ff"/><img src="assets/stats.svg?v=e6e07b72" width="100%" alt="12 projects · 151 releases · 867 downloads · 7 years on GitHub"/></picture>
 
 <sub>Release and download totals cover GitHub release assets for JustCode, SkyMe, JustMic, Parpar Executor. Downloads count files, including updates.</sub>
 <!-- section:stats:end -->
@@ -85,7 +85,7 @@
 <!-- section:shiplog:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-shiplog-light.svg?v=d421fcbc"/><img src="assets/h-shiplog.svg?v=0e7d71f6" width="100%" alt="07 // Ship log"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/shiplog-light.svg?v=d6f85e17"/><img src="assets/shiplog.svg?v=aa25416c" width="100%" alt="Ship log — latest releases and pushes"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/shiplog-light.svg?v=c2c1b56f"/><img src="assets/shiplog.svg?v=08d9b01e" width="100%" alt="Ship log — latest releases and pushes"/></picture>
 
 Vexy patch notes · [v3.3.1](https://vexybot.com/changelog#v3.3.1) · [v3.3.0](https://vexybot.com/changelog#v3.3.0) · [v3.2.0](https://vexybot.com/changelog#v3.2.0)
 <!-- section:shiplog:end -->
@@ -123,5 +123,5 @@ Vexy patch notes · [v3.3.1](https://vexybot.com/changelog#v3.3.1) · [v3.3.0](h
 <!-- section:visitors:end -->
 
 <!-- section:footer:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=d4f2a381"/><img src="assets/footer.svg?v=f7602240" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=7e0c8521"/><img src="assets/footer.svg?v=68ba4ece" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
 <!-- section:footer:end -->
