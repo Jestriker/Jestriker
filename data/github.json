@@ -1,6 +1,11 @@
 {
  "events": [
   {
+   "when": "2026-12-27T01:43:58Z",
+   "kind": "push",
+   "label": "Anti-Earrape"
+  },
+  {
    "when": "2026-11-17T18:02:27Z",
    "kind": "release",
    "label": "SkyMe v1.37.4"
@@ -34,11 +39,6 @@
    "when": "2026-10-09T13:14:08Z",
    "kind": "release",
    "label": "JustCode v0.3.0"
-  },
-  {
-   "when": "2026-10-08T18:08:10Z",
-   "kind": "release",
-   "label": "JustCode v0.2.0"
   }
  ],
  "releases": 151,
