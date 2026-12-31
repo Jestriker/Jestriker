@@ -2,7 +2,7 @@
      Edit tools.json or scripts/sections/*, not the blocks below. -->
 
 <!-- section:hero:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=27c9a73b"/><img src="assets/hero.svg?v=975b42bc" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=173e6a2b"/><img src="assets/hero.svg?v=056086db" width="100%" alt="LiamOS boot screen — Liam Abu, Cyber Security · Networking · Tool Builder. Press start to visit liam.plus"/></picture></a>
 <!-- section:hero:end -->
 
 <!-- section:badges:start -->
@@ -67,7 +67,7 @@
 <!-- section:activity:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-activity-light.svg?v=1ccfe267"/><img src="assets/h-activity.svg?v=f9d83384" width="100%" alt="Activity"/></picture>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=14f0609a"/><img src="assets/activity.svg?v=9783f9cb" width="100%" alt="3691 commits in the last 6 months across 110 active days, rendered as a 3D pixel-art city"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=f2538642"/><img src="assets/activity.svg?v=1e3a6316" width="100%" alt="3703 commits in the last 6 months across 111 active days, rendered as a 3D pixel-art city"/></picture></p>
 <!-- section:activity:end -->
 
 <br/>
@@ -85,9 +85,9 @@
 <!-- section:shiplog:start -->
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-shiplog-light.svg?v=d421fcbc"/><img src="assets/h-shiplog.svg?v=0e7d71f6" width="100%" alt="07 // Ship log"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/shiplog-light.svg?v=74e89810"/><img src="assets/shiplog.svg?v=c0551eaa" width="100%" alt="Ship log — latest releases and pushes"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/shiplog-light.svg?v=9326f353"/><img src="assets/shiplog.svg?v=02ba7600" width="100%" alt="Ship log — latest releases and pushes"/></picture>
 
-Vexy patch notes · [v3.12.2](https://vexybot.com/changelog#v3.12.2) · [v3.12.1](https://vexybot.com/changelog#v3.12.1) · [v3.12.0](https://vexybot.com/changelog#v3.12.0)
+Vexy patch notes · [v3.12.3](https://vexybot.com/changelog#v3.12.3) · [v3.12.2](https://vexybot.com/changelog#v3.12.2) · [v3.12.1](https://vexybot.com/changelog#v3.12.1)
 <!-- section:shiplog:end -->
 
 <br/>
@@ -123,5 +123,5 @@ Vexy patch notes · [v3.12.2](https://vexybot.com/changelog#v3.12.2) · [v3.12.1
 <!-- section:visitors:end -->
 
 <!-- section:footer:start -->
-<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=68136f91"/><img src="assets/footer.svg?v=ec69bdfe" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
+<a href="https://liam.plus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=75f18c26"/><img src="assets/footer.svg?v=66f2ecd5" width="100%" alt="Liam vs. Zombies — thanks for visiting"/></picture></a>
 <!-- section:footer:end -->

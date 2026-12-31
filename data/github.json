@@ -1,11 +1,6 @@
 {
  "events": [
   {
-   "when": "2026-12-30T00:54:02Z",
-   "kind": "push",
-   "label": "BirthTray"
-  },
-  {
    "when": "2026-12-28T23:13:18Z",
    "kind": "push",
    "label": "Anti-Earrape"
@@ -39,6 +34,11 @@
    "when": "2026-10-09T15:15:23Z",
    "kind": "release",
    "label": "JustCode v0.3.1"
+  },
+  {
+   "when": "2026-10-09T13:14:08Z",
+   "kind": "release",
+   "label": "JustCode v0.3.0"
   }
  ],
  "releases": 151,
